@@ -18,5 +18,6 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "dependi.npm.lockFileEnabled": true,
-  "cSpell.words": ["vcvars", "vcvarsall", "vsvars", "vsversion", "vswhere"]
+  "cSpell.words": ["vcvars", "vcvarsall", "vsvars", "vsversion", "vswhere"],
+  "cmake.sourceDirectory": "/home/aminya/GitHub/cmake-ts/example"
 }

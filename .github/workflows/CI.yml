@@ -14,12 +14,12 @@ jobs:
       matrix:
         os:
           - ubuntu-latest
-          - macos-13
+          - macos-15-intel
           - windows-latest
         cpp_arch:
           - x64
         include:
-          - os: macos-14 # arm
+          - os: macos-15 # arm
             cpp_arch: arm64
     steps:
       - uses: actions/checkout@v4
@@ -30,7 +30,7 @@ jobs:
         with:
           node-version-file: .nvmrc
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6.1.0
 
       - name: Setup Home Directory
         id: home
