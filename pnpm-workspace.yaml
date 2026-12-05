@@ -1,3 +1,4 @@
+publicHoistPattern: ['*']
 allowBuilds:
   '@biomejs/biome': true
   core-js: true
