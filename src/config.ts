@@ -1,6 +1,13 @@
 import { readJson } from "fs-extra"
 import which from "which"
-import type { Architecture, BuildCommandOptions, BuildConfiguration, BuildConfigurations, Options, Platform } from "./config-types.d"
+import type {
+  Architecture,
+  BuildCommandOptions,
+  BuildConfiguration,
+  BuildConfigurations,
+  Options,
+  Platform,
+} from "./config-types.d"
 import { getCmakeGenerator } from "./generator.js"
 import { logger } from "./lib.js"
 
@@ -200,7 +207,7 @@ const platforms = new Set<Platform>([
   "win32",
   "cygwin",
   "netbsd",
-  "wasm32"
+  "wasm32",
 ])
 
 const architectures = new Set<Architecture>([
@@ -216,7 +223,7 @@ const architectures = new Set<Architecture>([
   "s390",
   "s390x",
   "x64",
-  "unknown"
+  "unknown",
 ])
 
 const buildTypes = new Map<string, BuildConfiguration["buildType"]>([

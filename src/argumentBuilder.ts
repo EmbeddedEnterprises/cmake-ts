@@ -202,5 +202,5 @@ const cmakeSystemNameMap = {
   aix: "AIX",
   sunos: "SunOS",
   haiku: "Haiku",
-  wasm32: "Emscripten"
+  wasm32: "Emscripten",
 } as const

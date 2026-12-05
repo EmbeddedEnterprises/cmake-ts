@@ -1,9 +1,9 @@
 import memoizee from "memoizee"
 import which from "which"
 import { getCMakeArchitecture } from "./argumentBuilder.js"
+import type { Architecture, Platform } from "./config-types.js"
 import { execCapture } from "./utils/exec.js"
 import { logger } from "./utils/logger.js"
-import type { Platform, Architecture } from "./config-types.js"
 
 export const getCmakeGenerator = memoizee(
   async (
